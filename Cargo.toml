@@ -1,7 +1,11 @@
 [package]
 name = "graph"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
+readme = "README.md"
+description = "A simple graph library for directed, unweighted graphs."
+repository = "https://github.com/Havhingstor/graph"
+license = "LGPL-3.0-or-later"
 
 [dependencies]
 priority-queue = { version = "2.7.0", optional = true }
